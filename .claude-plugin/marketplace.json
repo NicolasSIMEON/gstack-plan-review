@@ -9,7 +9,7 @@
     {
       "name": "gstack-plan-review",
       "description": "Planning & review skills from gstack: office-hours, spec, plan reviews, code/design/devex review, security, retro, autoplan.",
-      "source": ".",
+      "source": "./plugins/gstack-plan-review",
       "category": "development"
     }
   ]
