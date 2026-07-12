@@ -1,0 +1,8 @@
+{
+  "name": "gstack-plan-review",
+  "description": "gstack planning & review skills packaged for Cowork: office-hours, spec, plan-ceo/eng/design/devex reviews, code review, design review, devex review, security (cso), retro, and the autoplan orchestrator. Markdown-workflow skills only — no browser/deploy tooling.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Repackaged from gstack (garrytan/gstack, MIT) for Cowork"
+  }
+}

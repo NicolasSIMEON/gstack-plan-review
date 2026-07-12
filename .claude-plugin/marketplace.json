@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "gstack-plan-review-marketplace",
+  "description": "Single-plugin marketplace hosting gstack's planning & review skills, repackaged so they can be installed in Cowork / claude.ai.",
+  "owner": {
+    "name": "Simeon"
+  },
+  "plugins": [
+    {
+      "name": "gstack-plan-review",
+      "description": "Planning & review skills from gstack: office-hours, spec, plan reviews, code/design/devex review, security, retro, autoplan.",
+      "source": ".",
+      "category": "development"
+    }
+  ]
+}
